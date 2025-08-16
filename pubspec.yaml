@@ -38,18 +38,23 @@ dependencies:
   retrofit: ^4.0.3
   shared_preferences: ^2.2.3
   form_inputs:
-    path: G:/packages/form_inputs
-    # git:
-    #   url: https://github.com/HishamKoptaN/form_inputs.git
+    git:
+      url: https://github.com/HishamKoptaN/form_inputs.git
+      ref: main
   error:
-    path: G:/packages/error
-    # git:
-    #   url: https://github.com/HishamKoptaN/form_inputs.git
+    git:
+      url: https://github.com/HishamKoptaN/error.git
+      ref: main
   flutter_localization: ^0.3.1
   flutter_localizations:
     sdk: flutter
   flutter:
     sdk: flutter
+dependency_overrides:
+  form_inputs:
+    path: G:/packages/form_inputs
+  error:
+    path: G:/packages/error
 dev_dependencies:
   build_runner: ^2.4.7
   freezed: ^2.5.7
